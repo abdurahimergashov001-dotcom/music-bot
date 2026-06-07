@@ -1,0 +1,16 @@
+{
+  "name": "audio-tag-editor-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to edit MP3 metadata and cover art",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "node-id3": "^0.2.6",
+    "dotenv": "^16.4.5",
+    "axios": "^1.6.7",
+    "fs-extra": "^11.2.0"
+  }
+}
