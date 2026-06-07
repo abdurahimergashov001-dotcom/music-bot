@@ -3,7 +3,14 @@ const nodeID3 = require('node-id3');
 const axios = require('axios');
 const fs = require('fs-extra');
 const path = require('path');
+const express = require('express'); // Added for Render
 require('dotenv').config();
+
+// Simple Express server for Render
+const app = express();
+const PORT = process.env.PORT || 3000;
+app.get('/', (req, res) => res.send('Bot is running!'));
+app.listen(PORT, () => console.log(`Server listening on port ${PORT}`));
 
 const bot = new Telegraf(process.env.BOT_TOKEN);
 const TEMP_DIR = path.join(__dirname, 'temp');
