@@ -7,10 +7,11 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "telegraf": "^4.16.3",
-    "node-id3": "^0.2.6",
-    "dotenv": "^16.4.5",
     "axios": "^1.6.7",
-    "fs-extra": "^11.2.0"
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "fs-extra": "^11.2.0",
+    "node-id3": "^0.2.6",
+    "telegraf": "^4.16.3"
   }
 }
